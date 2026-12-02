@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remington Resident — Hunian Arsitektural Modern</title>
+  <meta name="description" content="Remington Resident menghadirkan koleksi hunian arsitektural Arcline Estate, Forma House, dan Terra Cottage dengan masterplan kawasan terpadu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <!-- Minimal Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Remington Resident">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <path d="M4 4H12V12H4V4Z" fill="currentColor" />
+            <path d="M12 12H24V24H12V12Z" fill="currentColor" opacity="0.88" />
+            <path d="M4 16H9V24H4V16Z" fill="currentColor" opacity="0.45" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">REMINGTON</span>
+          <span class="brand-sub">RESIDENT</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link">Beranda</a></li>
+          <li><a href="#tipe-rumah" class="nav-link">Tipe Rumah</a></li>
+          <li><a href="#masterplan" class="nav-link">Masterplan</a></li>
+          <li><a href="#simulasi" class="nav-link">Simulasi KPR</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#kontak" class="btn btn-pill-light">
+          <span>Hubungi Kami</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Glass Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#beranda" class="mobile-nav-link">Beranda</a>
+        <a href="#tipe-rumah" class="mobile-nav-link">Tipe Rumah</a>
+        <a href="#masterplan" class="mobile-nav-link">Masterplan</a>
+        <a href="#simulasi" class="mobile-nav-link">Simulasi KPR</a>
+        <a href="#kontak" class="mobile-nav-link">Kontak</a>
+        <a href="#kontak" class="btn btn-pill-light mobile-nav-cta">Hubungi Kami &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         SECTION 1: FULL-BLEED CINEMATIC HERO BANNER
+         ==================================================================== -->
+    <section class="hero" id="beranda" aria-label="Banner Utama Remington Resident">
+      <!-- Full-bleed background banner slides (1.jpg, 2.jpg, 3.jpg) -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-slide is-active" data-index="0">
+          <img src="banner&amp;pic/1.jpg" alt="" />
+        </div>
+        <div class="hero-slide" data-index="1">
+          <img src="banner&amp;pic/2.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="hero-slide" data-index="2">
+          <img src="banner&amp;pic/3.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow" id="hero-eyebrow">ARSITEKTUR DALAM RITME ANDA</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="title-line-primary" id="hero-title-1">Menciptakan hunian,</span>
+            <span class="title-line-accent" id="hero-title-2">tempat Anda selalu ingin pulang</span>
+          </h1>
+          <p class="hero-subtitle" id="hero-subtitle">
+            Kami merancang hunian modern dan ruang lanskap terpadu yang menyatukan estetika arsitektur, fungsi ruang, dan ketenangan setiap hari.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#tipe-rumah" class="btn btn-pill-light btn-lg">
+              <span>Lihat Tipe Rumah</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#masterplan" class="btn btn-pill-glass btn-lg">
+              <span>Jelajahi Masterplan</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Subtle Banner Switcher -->
+        <div class="hero-switcher" role="tablist" aria-label="Pilih tampilan banner">
+          <button type="button" class="switcher-btn is-active" role="tab" aria-selected="true" data-slide="0" aria-label="Banner 1">01</button>
+          <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-slide="1" aria-label="Banner 2">02</button>
+          <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-slide="2" aria-label="Banner 3">03</button>
+        </div>
+
+        <!-- Bottom Minimal Metrics Bar (Clean Hairline Strip) -->
+        <div class="hero-metrics" aria-label="Ringkasan Remington Resident">
+          <div class="metric-item">
+            <span class="metric-value">3 Tipe</span>
+            <span class="metric-label">Koleksi arsitektur eksklusif</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">8 Zona</span>
+            <span class="metric-label">Fasilitas taman &amp; rekreasi</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">173–260 m²</span>
+            <span class="metric-label">Pilihan luas bangunan</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">1 Visi</span>
+            <span class="metric-label">Ketenangan hidup sehari-hari</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: TIPE RUMAH
+         ==================================================================== -->
+    <section class="section residences-section" id="tipe-rumah" aria-labelledby="residences-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">KOLEKSI HUNIAN</p>
+            <h2 class="section-title" id="residences-heading">
+              Tiga karakter arsitektur, <span class="title-muted">satu standar ruang</span>
+            </h2>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter tipe rumah">
+            <button type="button" class="filter-pill is-active" data-filter="all">Semua</button>
+            <button type="button" class="filter-pill" data-filter="pavilion">Paviliun</button>
+            <button type="button" class="filter-pill" data-filter="mountain">Kontemporer</button>
+            <button type="button" class="filter-pill" data-filter="elevated">Minimalis</button>
+          </div>
+        </div>
+
+        <div class="residences-grid" id="residences-grid">
+          <!-- Featured Wide Card: ARCLINE ESTATE -->
+          <article class="residence-card residence-card-wide" data-category="pavilion">
+            <div class="residence-image-wrap">
+              <img src="banner&amp;pic/ARCLINE ESTATE.jpg" alt="Arcline Estate — paviliun kaca modern satu lantai dengan kolam refleksi" loading="lazy" />
+              <div class="residence-image-overlay"></div>
+              <span class="glass-tag">Tipe Unggulan · ARC-260</span>
+            </div>
+
+            <div class="residence-info">
+              <div class="residence-top">
+                <div>
+                  <span class="residence-type">Paviliun Modern · 1 Lantai</span>
+                  <h3 class="residence-name">Arcline Estate</h3>
+                </div>
+                <div class="residence-price-box">
+                  <span class="price-caption">Mulai dari*</span>
+                  <strong class="residence-price">Rp 4,85 M</strong>
+                </div>
+              </div>
+
+              <p class="residence-desc">
+                Dinding kaca penuh dari lantai ke langit-langit yang membuka ruang keluarga langsung menuju kolam refleksi dan taman batu alami.
+              </p>
+
+              <div class="residence-specs">
+                <div class="spec-item"><span>LB</span><strong>260 m²</strong></div>
+                <div class="spec-item"><span>LT</span><strong>320 m²</strong></div>
+                <div class="spec-item"><span>Kamar</span><strong>4 + 1</strong></div>
+                <div class="spec-item"><span>K. Mandi</span><strong>4</strong></div>
+              </div>
+
+              <div class="residence-actions">
+                <button type="button" class="btn btn-pill-light btn-sm" data-open-modal="arcline">
+                  <span>Lihat Detail</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-pill-glass btn-sm" data-sim-unit="arcline">Simulasi KPR</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: FORMA HOUSE -->
+          <article class="residence-card" data-category="mountain">
+            <div class="residence-image-wrap">
+              <img src="banner&amp;pic/FORMAHOUSE.jpg" alt="Forma House — hunian kontemporer beratap miring dengan fasad kayu hangat dan dek taman" loading="lazy" />
+              <div class="residence-image-overlay"></div>
+              <span class="glass-tag">Kontemporer · FRM-215</span>
+            </div>
+
+            <div class="residence-info">
+              <div class="residence-top">
+                <div>
+                  <span class="residence-type">Atap Miring · Dek Kayu</span>
+                  <h3 class="residence-name">Forma House</h3>
+                </div>
+                <div class="residence-price-box">
+                  <span class="price-caption">Mulai dari*</span>
+                  <strong class="residence-price">Rp 3,60 M</strong>
+                </div>
+              </div>
+
+              <p class="residence-desc">
+                Siluet atap geometris berpadu panel kayu hangat dan dek teras terbuka yang menyatu dengan lanskap hijau.
+              </p>
+
+              <div class="residence-specs">
+                <div class="spec-item"><span>LB</span><strong>215 m²</strong></div>
+                <div class="spec-item"><span>LT</span><strong>250 m²</strong></div>
+                <div class="spec-item"><span>Kamar</span><strong>3 + 1</strong></div>
+                <div class="spec-item"><span>K. Mandi</span><strong>3</strong></div>
+              </div>
+
+              <div class="residence-actions">
+                <button type="button" class="btn btn-pill-light btn-sm" data-open-modal="forma">
+                  <span>Lihat Detail</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-pill-glass btn-sm" data-sim-unit="forma">Simulasi KPR</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: TERRA COTTAGE -->
+          <article class="residence-card" data-category="elevated">
+            <div class="residence-image-wrap">
+              <img src="banner&amp;pic/Terra Cottage.jpg" alt="Terra Cottage — hunian minimalis elevasi dengan balkon kaca panoramik" loading="lazy" />
+              <div class="residence-image-overlay"></div>
+              <span class="glass-tag">Minimalis · TRC-173</span>
+            </div>
+
+            <div class="residence-info">
+              <div class="residence-top">
+                <div>
+                  <span class="residence-type">Struktur Elevasi · Panoramik</span>
+                  <h3 class="residence-name">Terra Cottage</h3>
+                </div>
+                <div class="residence-price-box">
+                  <span class="price-caption">Mulai dari*</span>
+                  <strong class="residence-price">Rp 2,75 M</strong>
+                </div>
+              </div>
+
+              <p class="residence-desc">
+                Hunian ringkas 173 m² berstruktur elevasi dengan balkon panoramik dan perlindungan atap lebar untuk kenyamanan tropis.
+              </p>
+
+              <div class="residence-specs">
+                <div class="spec-item"><span>LB</span><strong>173 m²</strong></div>
+                <div class="spec-item"><span>LT</span><strong>200 m²</strong></div>
+                <div class="spec-item"><span>Kamar</span><strong>3</strong></div>
+                <div class="spec-item"><span>K. Mandi</span><strong>2</strong></div>
+              </div>
+
+              <div class="residence-actions">
+                <button type="button" class="btn btn-pill-light btn-sm" data-open-modal="terra">
+                  <span>Lihat Detail</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-pill-glass btn-sm" data-sim-unit="terra">Simulasi KPR</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="subtle-footnote" data-sample="true">
+          *Harga dan luas tanah merupakan estimasi katalog ilustrasi Remington Resident; sesuaikan dengan pricelist resmi saat peluncuran.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: INTERACTIVE MASTERPLAN MAP
+         ==================================================================== -->
+    <section class="section map-section" id="masterplan" aria-labelledby="masterplan-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">MASTERPLAN KAWASAN</p>
+            <h2 class="section-title" id="masterplan-heading">
+              Lanskap terbuka, <span class="title-muted">terhubung di setiap langkah</span>
+            </h2>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter zona peta">
+            <button type="button" class="map-filter-pill is-active" data-map-filter="all">Semua Zona</button>
+            <button type="button" class="map-filter-pill" data-map-filter="water">Air &amp; Rekreasi</button>
+            <button type="button" class="map-filter-pill" data-map-filter="community">Komunal</button>
+            <button type="button" class="map-filter-pill" data-map-filter="sport">Olahraga</button>
+          </div>
+        </div>
+
+        <div class="masterplan-grid">
+          <!-- Interactive Map Frame -->
+          <div class="glass-panel map-frame">
+            <div class="map-bar">
+              <span class="map-bar-hint">Klik pin bernomor untuk detail · Geser peta saat diperbesar</span>
+              <div class="zoom-group" aria-label="Kontrol zoom peta">
+                <button type="button" class="zoom-btn" id="map-zoom-out" aria-label="Perkecil peta">−</button>
+                <span class="zoom-readout" id="map-zoom-level" aria-live="polite">100%</span>
+                <button type="button" class="zoom-btn" id="map-zoom-in" aria-label="Perbesar peta">+</button>
+                <button type="button" class="zoom-btn zoom-btn-text" id="map-zoom-reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="map-viewport" id="map-viewport">
+              <div class="map-canvas" id="map-canvas">
+                <img src="banner&amp;pic/map.jpg" alt="Masterplan Remington Resident menampilkan lagoon, clubhouse, taman botani, lapangan olahraga, area bermain, dan jalur lari" class="map-image" draggable="false" />
+                <div class="map-pins-layer" id="map-pins-layer"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Zone Glass Panel + Index -->
+          <aside class="map-sidebar" aria-label="Informasi zona masterplan">
+            <div class="glass-panel zone-card" aria-live="polite">
+              <div class="zone-card-meta">
+                <span class="zone-num-pill" id="zone-detail-code">01</span>
+                <span class="zone-cat-text" id="zone-detail-cat">Air &amp; Rekreasi</span>
+              </div>
+              <h3 class="zone-card-title" id="zone-detail-title">Lagoon &amp; Water Pavilion</h3>
+              <p class="zone-card-desc" id="zone-detail-desc">
+                Kolam lanskap utama berbentuk organik dengan pulau taman di tengah dan paviliun melengkung untuk bersantai di tepi air.
+              </p>
+              <ul class="zone-points" id="zone-detail-highlights"></ul>
+            </div>
+
+            <div class="glass-panel zone-directory">
+              <p class="directory-label">Indeks Zona Kawasan</p>
+              <div class="zone-list" id="zone-list" role="listbox" aria-label="Daftar zona peta"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: SIMULASI KPR (CLEAN GLASS CALCULATOR)
+         ==================================================================== -->
+    <section class="section kpr-section" id="simulasi" aria-labelledby="kpr-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">PERENCANAAN PEMBIAYAAN</p>
+            <h2 class="section-title" id="kpr-heading">
+              Simulasi KPR, <span class="title-muted">transparan sejak awal</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="glass-panel kpr-shell" data-sample="true">
+          <form class="kpr-inputs" id="kpr-form" novalidate>
+            <div class="field">
+              <label for="kpr-unit">Pilih Tipe Hunian</label>
+              <select id="kpr-unit" name="unit">
+                <option value="4850000000">Arcline Estate — Rp 4.850.000.000</option>
+                <option value="3600000000">Forma House — Rp 3.600.000.000</option>
+                <option value="2750000000">Terra Cottage — Rp 2.750.000.000</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <div class="field-label-row">
+                  <label for="kpr-dp">Uang Muka (DP)</label>
+                  <span class="field-val" id="kpr-dp-label">20%</span>
+                </div>
+                <input type="range" id="kpr-dp" name="dp" min="10" max="50" step="5" value="20" />
+              </div>
+
+              <div class="field">
+                <div class="field-label-row">
+                  <label for="kpr-tenor">Tenor Cicilan</label>
+                  <span class="field-val" id="kpr-tenor-label">15 Tahun</span>
+                </div>
+                <input type="range" id="kpr-tenor" name="tenor" min="5" max="25" step="5" value="15" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="kpr-rate">Estimasi Suku Bunga (% per tahun)</label>
+              <input type="number" id="kpr-rate" name="rate" min="2" max="15" step="0.25" value="6.5" />
+            </div>
+          </form>
+
+          <div class="kpr-summary">
+            <span class="summary-label">Estimasi Angsuran / Bulan</span>
+            <output class="summary-figure" id="kpr-monthly" for="kpr-unit kpr-dp kpr-tenor kpr-rate">Rp 33.801.797</output>
+            <p class="summary-unit" id="kpr-selected-name">Arcline Estate · Tenor 15 Tahun</p>
+
+            <dl class="summary-list">
+              <div><dt>Harga Unit*</dt><dd id="kpr-price-out">Rp 4.850.000.000</dd></div>
+              <div><dt>Uang Muka</dt><dd id="kpr-dp-out">Rp 970.000.000 (20%)</dd></div>
+              <div><dt>Pokok Pinjaman</dt><dd id="kpr-loan-out">Rp 3.880.000.000</dd></div>
+              <div><dt>Asumsi Bunga</dt><dd id="kpr-rate-out">6,50% / thn</dd></div>
+            </dl>
+
+            <a href="#kontak" class="btn btn-pill-light btn-full">Diskusikan Skema Pembayaran &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: KONTAK & KUNJUNGAN (REMINGTON RESIDENT)
+         ==================================================================== -->
+    <section class="section contact-section" id="kontak" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p class="section-eyebrow">GALERI PEMASARAN</p>
+            <h2 class="section-title" id="contact-heading">
+              Mari berbincang tentang <span class="title-muted">hunian Anda</span>
+            </h2>
+            <p class="contact-lead">
+              Jadwalkan kunjungan privat ke Remington Resident untuk melihat langsung material bangunan, rumah contoh, dan lanskap kawasan.
+            </p>
+
+            <dl class="contact-list">
+              <div>
+                <dt>Email Resmi</dt>
+                <dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+              </div>
+              <div>
+                <dt>Jam Galeri</dt>
+                <dd>Senin – Minggu, 09.00 – 17.30 WIB</dd>
+              </div>
+              <div>
+                <dt>Koleksi Rumah Contoh</dt>
+                <dd>Arcline Estate · Forma House · Terra Cottage</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="glass-panel contact-form-wrap">
+            <form id="visit-form" novalidate>
+              <div class="field">
+                <label for="visitor-name">Nama Lengkap <span class="req">*</span></label>
+                <input type="text" id="visitor-name" name="name" autocomplete="name" required placeholder="Nama Anda" />
+                <span class="field-error" id="err-name" role="alert"></span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="visitor-email">Email <span class="req">*</span></label>
+                  <input type="email" id="visitor-email" name="email" autocomplete="email" required placeholder="nama@example.com" />
+                  <span class="field-error" id="err-email" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="visitor-date">Tanggal Kunjungan <span class="req">*</span></label>
+                  <input type="date" id="visitor-date" name="date" required />
+                  <span class="field-error" id="err-date" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="visitor-unit">Tipe yang Diminati</label>
+                <select id="visitor-unit" name="unit">
+                  <option value="Arcline Estate">Arcline Estate (260 m²)</option>
+                  <option value="Forma House">Forma House (215 m²)</option>
+                  <option value="Terra Cottage">Terra Cottage (173 m²)</option>
+                  <option value="Semua Tipe">Semua Tipe Hunian</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="visitor-notes">Catatan (Opsional)</label>
+                <textarea id="visitor-notes" name="notes" rows="3" placeholder="Preferensi waktu kunjungan atau pertanyaan tambahan"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-pill-light btn-full">
+                <span>Kirim Jadwal Kunjungan</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+
+              <div class="form-status" id="visit-form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">REMINGTON</span>
+        <span class="brand-sub">RESIDENT</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Navigasi footer">
+        <a href="#beranda">Beranda</a>
+        <a href="#tipe-rumah">Tipe Rumah</a>
+        <a href="#masterplan">Masterplan</a>
+        <a href="#simulasi">Simulasi KPR</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </nav>
+
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Remington Resident.</p>
+    </div>
+  </footer>
+
+  <!-- Glass Detail Modal -->
+  <div class="modal-backdrop" id="property-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="glass-panel modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail unit">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img src="" alt="" id="modal-img" />
+        </div>
+        <div class="modal-body">
+          <span class="residence-type" id="modal-tag"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="modal-specs" id="modal-specs"></div>
+
+          <ul class="modal-features" id="modal-features"></ul>
+
+          <div class="modal-footer">
+            <div>
+              <span class="price-caption">Estimasi Harga*</span>
+              <strong class="modal-price" id="modal-price"></strong>
+            </div>
+            <div class="modal-actions">
+              <button type="button" class="btn btn-pill-glass btn-sm" id="modal-to-kpr">Hitung KPR</button>
+              <button type="button" class="btn btn-pill-light btn-sm" id="modal-to-visit">Jadwalkan Tur</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
